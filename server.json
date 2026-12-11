@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.yunoc/site",
+  "title": "Yunoc Public Site",
+  "description": "Read-only access to Yunoc plans, device setup guides, and troubleshooting docs as Markdown.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.yunoc.com/",
+  "icons": [
+    {
+      "src": "https://www.yunoc.com/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": ["180x180"]
+    },
+    {
+      "src": "https://www.yunoc.com/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.yunoc.com/mcp"
+    }
+  ]
+}
