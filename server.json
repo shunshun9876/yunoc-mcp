@@ -3,8 +3,13 @@
   "name": "com.yunoc/site",
   "title": "Yunoc Public Site",
   "description": "Read-only access to Yunoc plans, device setup guides, and troubleshooting docs as Markdown.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://www.yunoc.com/",
+  "repository": {
+    "url": "https://github.com/shunshun9876/yunoc-mcp",
+    "source": "github",
+    "id": "1493173722"
+  },
   "icons": [
     {
       "src": "https://www.yunoc.com/apple-touch-icon.png",
