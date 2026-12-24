@@ -9,7 +9,7 @@
 [![Transport](https://img.shields.io/badge/Transport-Streamable%20HTTP-2E7D32)](https://www.yunoc.com/mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-Public, read-only remote **Model Context Protocol (MCP)** server for [Yunoc](https://www.yunoc.com/?lang=en) — an enterprise-grade cross-border secure connection service.
+Public, read-only remote **Model Context Protocol (MCP)** server for [Yunoc](https://www.yunoc.com/en) — an enterprise-grade cross-border secure connection service.
 
 This repository provides connection documentation, client configuration snippets, registry metadata (`server.json`), and an index of public setup and troubleshooting guides for AI assistants and developers. No authentication, API key, or local runtime installation is required to connect.
 
@@ -26,7 +26,7 @@ This repository provides connection documentation, client configuration snippets
 | **Authentication** | None (public read-only data) |
 | **Server Card (SEP-2127)** | `https://www.yunoc.com/mcp/server-card` |
 | **Well-Known Server Card** | `https://www.yunoc.com/.well-known/mcp/server-card.json` |
-| **Website** | `https://www.yunoc.com/?lang=en` |
+| **Website** | `https://www.yunoc.com/en` |
 
 ---
 
@@ -125,7 +125,7 @@ See [docs/guides-and-troubleshooting.en.md](docs/guides-and-troubleshooting.en.m
 - This MCP endpoint serves **only publicly published pages and plan catalog data**.
 - It does **not** access user accounts, orders, billing records, or personal connection credentials.
 - Agents using these tools must never ask users to paste account passwords, payment credentials, or personal connection settings into prompts.
-- Privacy Policy: https://www.yunoc.com/privacy?lang=en · Terms of Service: https://www.yunoc.com/terms?lang=en
+- Privacy Policy: https://www.yunoc.com/en/privacy · Terms of Service: https://www.yunoc.com/en/terms
 
 ## License
 
